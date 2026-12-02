@@ -78,6 +78,8 @@ Bump `CACHE` in `sw.js` whenever a shell file changes.
 | `tools/build-site.mjs` | Builds `dist/` (single-file Worker bundle) for deployment |
 | `deploy/` | Worker entry and deployment manifest |
 | `sw.js`, `manifest.webmanifest`, `icons/` | Offline shell, app manifest, artwork |
+| `screenshots/` | The screens shown at the top of this README |
+| `LICENSE` | The terms this game is offered under |
 | `REVIEW-BRIEF.md` | One-page brief for a type 1 reviewer |
 | `RELEASE.md` | Release checklist and live URLs |
 
