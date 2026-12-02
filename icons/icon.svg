@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="3 A.M. Compression Low">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241a3a" />
+      <stop offset="0.55" stop-color="#12101d" />
+      <stop offset="1" stop-color="#080610" />
+    </linearGradient>
+    <linearGradient id="trace" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7fe0c0" />
+      <stop offset="0.42" stop-color="#ffb65c" />
+      <stop offset="1" stop-color="#ff7a68" />
+    </linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ff7a68" stop-opacity="0.6" />
+      <stop offset="1" stop-color="#ff7a68" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <path
+    d="M62 222 H148 L174 222 L196 294 L220 140 L244 248 L266 218 H320 L346 318 L372 156 L394 222 H450"
+    fill="none"
+    stroke="url(#trace)"
+    stroke-width="30"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="346" cy="318" r="64" fill="url(#halo)" />
+  <circle cx="346" cy="318" r="18" fill="#ff7a68" />
+</svg>
