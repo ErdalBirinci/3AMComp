@@ -15,25 +15,24 @@ players, one phone, about fifteen minutes — played face to face, one turn at a
 
 Real screens from the app at phone width, played the way the table plays it: one phone, passed hand to hand.
 
+<p align="center">
+  <img src="screenshots/turn.png" alt="A card and its lines, each with a Bandwidth cost" width="300">
+  <br><sub><b>A turn.</b> One card, one decision, and the Bandwidth each line costs.</sub>
+</p>
+
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="screenshots/turn.png" alt="A card, three lines, and the Bandwidth each one costs" width="300">
-      <br><sub><b>A turn.</b> One card, three lines, and the Bandwidth each one costs.</sub>
+    <td align="center" width="33%">
+      <img src="screenshots/handoff.png" alt="Pass the phone to Mira, the Partner" width="210">
+      <br><sub><b>Pass the phone.</b> One person decides.</sub>
     </td>
-    <td align="center" width="50%">
-      <img src="screenshots/handoff.png" alt="Pass the phone to Mira, the Partner" width="300">
-      <br><sub><b>Pass the phone.</b> One person decides; everyone else keeps their hands off.</sub>
+    <td align="center" width="33%">
+      <img src="screenshots/dawn.png" alt="Dawn, with the trust reveal and the ending Still Learning" width="210">
+      <br><sub><b>Dawn.</b> Trust is read out once.</sub>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="screenshots/dawn.png" alt="Dawn, with the trust reveal and the ending Still Learning" width="300">
-      <br><sub><b>Dawn.</b> Trust is revealed once, as one number, for everyone.</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="screenshots/home.png" alt="The 3 A.M. title screen" width="300">
-      <br><sub><b>The title screen.</b> Installs to the home screen and runs with no signal.</sub>
+    <td align="center" width="33%">
+      <img src="screenshots/home.png" alt="The 3 A.M. title screen" width="210">
+      <br><sub><b>The title screen.</b> Runs offline.</sub>
     </td>
   </tr>
 </table>
