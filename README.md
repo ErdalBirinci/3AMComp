@@ -11,6 +11,33 @@ players, one phone, about fifteen minutes — played face to face, one turn at a
 - **Project site:** https://erdalbirinci.github.io/3AMComp/
 - **Print & play:** https://3-a-m-compression-low-3b7czk.freebuff.site/print.html
 
+## Screenshots
+
+Real screens from the app at phone width, played the way the table plays it: one phone, passed hand to hand.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/turn.png" alt="A card, three lines, and the Bandwidth each one costs" width="300">
+      <br><sub><b>A turn.</b> One card, three lines, and the Bandwidth each one costs.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/handoff.png" alt="Pass the phone to Mira, the Partner" width="300">
+      <br><sub><b>Pass the phone.</b> One person decides; everyone else keeps their hands off.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="screenshots/dawn.png" alt="Dawn, with the trust reveal and the ending Still Learning" width="300">
+      <br><sub><b>Dawn.</b> Trust is revealed once, as one number, for everyone.</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="screenshots/home.png" alt="The 3 A.M. title screen" width="300">
+      <br><sub><b>The title screen.</b> Installs to the home screen and runs with no signal.</sub>
+    </td>
+  </tr>
+</table>
+
 ## How it plays
 
 Three acts — morning, evening, 3 a.m. — with eight scenes each, for twenty-four cards in total. Every turn one
@@ -57,5 +84,6 @@ Bump `CACHE` in `sw.js` whenever a shell file changes.
 
 ## License
 
-Content is provided for personal and non-commercial play. If you want to adapt or republish it, open an issue
-first.
+Source-available, not open source: play it, and pass it on unmodified, for personal and non-commercial use with
+attribution. Translations, remixes, other editions and commercial use need permission first — ask in an issue.
+The full terms are in [LICENSE](LICENSE).
